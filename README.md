@@ -6,18 +6,18 @@ keamanan siber. Sebagian besar dalam Bahasa Indonesia.
 ## 📂 Daftar Dokumen
 
 ### Penetration Testing
-- [Laporan Penetration Testing DVAPI](link) — *Aug 2026*
-- [Laporan Penetration Testing OWASP Juice Shop](link) — *Aug 2026*
+- [Laporan Penetration Testing DVAPI](link)
+- [Laporan Penetration Testing OWASP Juice Shop](link) 
 
 ### CTF & Lab
-- [LeakyWhale CTF — Docker Escape](link) — *Aug 2026*
-- [Write-Up Mini CTF Foresty Lab](link) — *Dec 2026*
-- [Write-Up DC-1 dan DC-2](link) — *Jul 2026*
+- [LeakyWhale CTF — Docker Escape](link) 
+- [Write-Up Mini CTF Foresty Lab](link) 
+- [Write-Up DC-1 dan DC-2](link) 
 
 ### Infrastruktur & Network Security
-- [Laporan Setup VPS](link) — *Sep 2026*
-- [Write-Up VPS](link) — *Sep 2026*
-- [Laporan Tugas ZTNA](link) — *Aug 2026*
+- [Laporan Setup VPS](link) 
+- [Write-Up VPS](link) 
+- [Laporan Tugas ZTNA](link) 
 
 ## ⚠️ Disclaimer
 Semua materi di sini dibuat untuk tujuan edukasi dan dokumentasi lab pribadi. 
